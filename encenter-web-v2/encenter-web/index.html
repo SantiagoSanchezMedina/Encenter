@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>Encenter Tulyehualco | Clases de inglés</title>
+  <meta name="description" content="Clases de inglés para niños, adolescentes y adultos en Santiago Tulyehualco, Xochimilco. Preparación y aplicación del TOEFL.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+
+  <!-- Tipografía Lexend, de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&amp;display=swap">
+
+  <!-- Todo el diseño (colores, tamaños, espacios) está en este archivo -->
+  <link rel="stylesheet" href="estilos.css">
+
+  <!-- Menú del celular y sección activa -->
+  <script src="menu.js" defer></script>
+
+  <!-- Movimiento al desplazarse y cambio gradual de fotos -->
+  <script src="efectos.js" defer></script>
+
+  <!-- Botón para copiar el correo -->
+  <script src="contacto.js" defer></script>
+</head>
+<body id="inicio">
+
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ENCABEZADO: se queda fijo arriba para tener siempre a la mano el menú -->
+  <header class="encabezado">
+    <div class="contenedor encabezado-fila">
+      <a class="marca" href="#inicio" aria-label="Encenter Tulyehualco, inicio">
+        <img src="logo.svg" alt="" width="48" height="48">
+        <span class="marca-texto"><strong>Encenter</strong><small>Tulyehualco</small></span>
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="icono-abrir" d="M3 6h18M3 12h18M3 18h18"/><path class="icono-cerrar" d="M5 5l14 14M19 5L5 19"/></svg>
+        <span>Menú</span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#cursos">Cursos</a>
+        <a href="#horarios">Horarios y costos</a>
+        <a href="#toefl">TOEFL</a>
+        <a href="#escuela">La escuela</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+    <div class="progreso" aria-hidden="true"></div>   <!-- avance de lectura -->
+  </header>
+
+  <main id="contenido">
+
+    <!-- PORTADA -->
+    <section class="portada">
+      <div class="contenedor portada-columnas">
+        <div class="portada-texto">
+          <h1>¡Atrévete a ser diferente, a&nbsp;ser&nbsp;bilingüe!</h1>
+          <p>Clases de inglés para niños, adolescentes y adultos en Santiago Tulyehualco, Xochimilco.</p>
+          <div class="botones">
+            <a class="boton" href="https://wa.me/525515474118?text=Hola%2C%20quiero%20informes%20sobre%20los%20cursos%20de%20ingl%C3%A9s">Pide informes por WhatsApp</a>
+            <a class="boton boton-borde" href="#cursos">Ver cursos</a>
+          </div>
+        </div>
+        <div class="portada-dibujo">
+          <svg viewBox="20 20 560 560" class="rombos" overflow="visible" role="img" aria-label="Cinco rombos de colores: escribe, escucha, habla, lee y avanza">
+            <g class="rombo" data-x="-1" data-y="-1">
+            <path d="M160 25L295 160 160 295 25 160z" fill="#ffffff"/>
+            <g transform="translate(160 136) scale(.88)" fill="#141414">
+            <path d="M-17 -64h34v14h-34zM-17 -44h34v68h-34zM-17 30h34L0 66z"/></g>
+            <text x="160" y="236" text-anchor="middle" font-size="25" font-weight="700" fill="#141414">Escribe</text>
+            </g>
+            <g class="rombo" data-x="1" data-y="-1">
+            <path d="M440 25L575 160 440 295 305 160z" fill="#35C0F0"/>
+            <g transform="translate(440 136) scale(.88)" fill="#141414">
+            <path d="M-36 -8C-36 -62 42 -64 42 -8 42 24 10 26 8 50 6 72 -22 72 -26 50M-14 -6C-14 -34 20 -34 20 -6 20 8 4 10 0 22" fill="none" stroke="#141414" stroke-width="11" stroke-linecap="round"/></g>
+            <text x="440" y="236" text-anchor="middle" font-size="25" font-weight="700" fill="#141414">Escucha</text>
+            </g>
+            <g class="rombo" data-x="-1" data-y="1">
+            <path d="M160 305L295 440 160 575 25 440z" fill="#F8961F"/>
+            <g transform="translate(160 416) scale(.88)" fill="#141414">
+            <path d="M-56 62V30C-84 0 -72 -62 -18 -62 14 -62 24 -40 24 -22L38 2 25 8 27 22 15 26 17 38C15 46 3 46 -11 44V62z"/>
+            <path d="M48 2C57 14 57 26 48 38M63 -8C80 10 80 30 63 48" fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round"/></g>
+            <text x="160" y="516" text-anchor="middle" font-size="25" font-weight="700" fill="#141414">Habla</text>
+            </g>
+            <g class="rombo" data-x="1" data-y="1">
+            <path d="M440 305L575 440 440 575 305 440z" fill="#9CCB3B"/>
+            <g transform="translate(440 416) scale(.88)" fill="#141414">
+            <path d="M-4 -30C-22 -46 -48 -46 -68 -38V36C-48 28 -22 30 -4 44zM4 -30C22 -46 48 -46 68 -38V36C48 28 22 30 4 44z"/></g>
+            <text x="440" y="516" text-anchor="middle" font-size="25" font-weight="700" fill="#141414">Lee</text>
+            </g>
+            <g class="rombo" data-x="0" data-y="0">
+            <path d="M300 165L435 300 300 435 165 300z" fill="#F0409A"/>
+            <g transform="translate(300 300)" fill="#141414">
+            <path d="M-66 -15H8V-52L72 0 8 52V15H-66z"/></g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEÑAS DE GOOGLE
+         Datos vistos en Google Maps en diciembre de 2026. No se actualizan solos:
+         revisa de vez en cuando la calificación y el número de reseñas. -->
+    <section class="resenas" aria-label="Reseñas en Google">
+      <div class="contenedor resenas-columnas">
+        <div class="calificacion">
+          <strong>4.4</strong>
+          <div>
+            <div class="estrellas" role="img" aria-label="4.4 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.100L12 17.9 5.6 21.4 7 14.3 1.7 9.300l7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.100L12 17.9 5.6 21.4 7 14.3 1.7 9.300l7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.100L12 17.9 5.6 21.4 7 14.3 1.7 9.300l7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.100L12 17.9 5.6 21.4 7 14.3 1.7 9.300l7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="media"><stop offset="40%" stop-color="#141414"/><stop offset="40%" stop-color="#ffffff"/></linearGradient></defs><path fill="url(#media)" d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.100L12 17.9 5.6 21.4 7 14.3 1.7 9.300l7.2-.9z"/></svg></div>
+            <p>48 reseñas en Google</p>
+          </div>
+        </div>
+        <blockquote>“Los profesores hacen que aprender sea más fácil y divertido”</blockquote>
+        <a class="boton boton-borde" href="https://www.google.com/maps/search/?api=1&amp;query=Encenter+Tulyehualco" target="_blank" rel="noopener">Leer reseñas en Google</a>
+      </div>
+    </section>
+
+    <!-- CURSOS -->
+    <section id="cursos" class="seccion">
+      <div class="contenedor">
+        <h2>Un curso para cada etapa</h2>
+        <div class="cursos">
+          <article class="curso naranja">
+            <h3>Niños</h3>
+            <p>Aprenden inglés jugando, con clases dinámicas y maestros pacientes.</p>
+            <p class="curso-datos"><span class="pendiente">[Edades]</span> <span class="pendiente">[Niveles]</span></p>
+            <a class="enlace" href="https://wa.me/525515474118?text=Hola%2C%20quiero%20informes%20sobre%20el%20curso%20para%20ni%C3%B1os">Pedir informes<span class="solo-lector"> sobre el curso para niños</span></a>
+          </article>
+          <article class="curso azul">
+            <h3>Adolescentes</h3>
+            <p>Inglés para la escuela, los exámenes y todo lo que ven, leen y escuchan.</p>
+            <p class="curso-datos"><span class="pendiente">[Edades]</span> <span class="pendiente">[Niveles]</span></p>
+            <a class="enlace" href="https://wa.me/525515474118?text=Hola%2C%20quiero%20informes%20sobre%20el%20curso%20para%20adolescentes">Pedir informes<span class="solo-lector"> sobre el curso para adolescentes</span></a>
+          </article>
+          <article class="curso verde">
+            <h3>Adultos</h3>
+            <p>Para el trabajo, los viajes o ese pendiente de hace años. Entre semana o en sábado.</p>
+            <p class="curso-datos"><span class="pendiente">[Niveles]</span> <span class="pendiente">[Duración]</span></p>
+            <a class="enlace" href="https://wa.me/525515474118?text=Hola%2C%20quiero%20informes%20sobre%20el%20curso%20para%20adultos">Pedir informes<span class="solo-lector"> sobre el curso para adultos</span></a>
+          </article>
+          <article class="curso gris curso-ancho">
+            <h3>Maestros</h3>
+            <p>Cursos pensados para quienes dan clases y quieren fortalecer su inglés.</p>
+            <p class="curso-datos"><span class="pendiente">[Contenido del curso]</span></p>
+            <a class="enlace" href="https://wa.me/525515474118?text=Hola%2C%20quiero%20informes%20sobre%20el%20curso%20para%20maestros">Pedir informes<span class="solo-lector"> sobre el curso para maestros</span></a>
+          </article>
+          <article class="curso magenta curso-ancho">
+            <h3>Club de conversación</h3>
+            <p>Un espacio para soltarte a hablar y practicar con otras personas.</p>
+            <p class="curso-datos"><span class="pendiente">[Días y requisitos]</span></p>
+            <a class="enlace" href="https://wa.me/525515474118?text=Hola%2C%20quiero%20informes%20sobre%20el%20club%20de%20conversaci%C3%B3n">Pedir informes<span class="solo-lector"> sobre el club de conversación</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIOS Y COSTOS: es lo que más se pregunta, por eso va justo después de los cursos -->
+    <section id="horarios" class="seccion gris">
+      <div class="contenedor">
+        <h2>Horarios y costos</h2>
+        <div class="turnos">
+          <article class="turno">
+            <h3>Por la mañana</h3>
+            <p>Entre semana, antes de empezar el día o mientras los niños están en la escuela.</p>
+            <p><span class="pendiente">[Horarios de grupos]</span> <span class="pendiente">[Costo e inscripción]</span></p>
+          </article>
+          <article class="turno">
+            <h3>Por la tarde</h3>
+            <p>Entre semana, al salir de la escuela o del trabajo.</p>
+            <p><span class="pendiente">[Horarios de grupos]</span> <span class="pendiente">[Costo e inscripción]</span></p>
+          </article>
+          <article class="turno">
+            <h3>En sábado</h3>
+            <p>Si entre semana no te da tiempo, avanza el fin de semana.</p>
+            <p><span class="pendiente">[Horarios de grupos]</span> <span class="pendiente">[Costo e inscripción]</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOEFL -->
+    <section id="toefl" class="seccion azul">
+      <div class="contenedor">
+        <div class="titulo-con-texto">
+          <h2>Prepárate y presenta tu TOEFL en Tulyehualco</h2>
+          <p>En Encenter te preparas para el examen y también lo presentas, sin tener que cruzar la ciudad.</p>
+        </div>
+        <ol class="pasos">
+          <li>
+            <h3>Prepárate</h3>
+            <p>Practica con maestros las partes del examen.</p>
+          </li>
+          <li>
+            <h3>Preséntalo</h3>
+            <p>Haz el examen en la escuela. <span class="pendiente">[Próximas fechas]</span></p>
+          </li>
+          <li>
+            <h3>Recibe tu resultado</h3>
+            <p>Obtén tu constancia con puntaje. <span class="pendiente">[Costo y tiempo de entrega]</span></p>
+          </li>
+        </ol>
+        <a class="boton" href="https://wa.me/525515474118?text=Hola%2C%20quiero%20informes%20sobre%20el%20TOEFL">Pregunta por el TOEFL</a>
+      </div>
+    </section>
+
+    <!-- LA ESCUELA -->
+    <section id="escuela" class="seccion">
+      <div class="contenedor">
+        <div class="titulo-con-texto">
+          <h2>Aquí también se convive</h2>
+          <p>Halloween, Navidad, cumpleaños y logros: el inglés también se vive fuera del libro.</p>
+        </div>
+        <!-- GALERÍA: las imágenes cambian solas, poco a poco (ver efectos.js).
+             Son dibujos de muestra. Para poner una foto real:
+             1. Guarda la foto en la carpeta "fotos", por ejemplo navidad.jpg
+             2. Cambia aquí el src: src="fotos/navidad.jpg"
+             Para agregar otra, copia un <figure> completo y pégalo abajo. -->
+        <div class="escuela-columnas">
+          <div class="galeria" role="group" aria-roledescription="carrusel" aria-label="Fotos de la escuela">
+            <div class="galeria-fotos">
+              <figure class="galeria-foto visible">
+                <img src="fotos/clase.svg" alt="Tres estudiantes frente al pizarrón" width="1200" height="800">
+                <figcaption>Grupo en clase</figcaption>
+              </figure>
+              <figure class="galeria-foto">
+                <img src="fotos/navidad.svg" alt="Dos estudiantes con gorro navideño junto a un árbol" width="1200" height="800" loading="lazy">
+                <figcaption>Navidad en la escuela</figcaption>
+              </figure>
+              <figure class="galeria-foto">
+                <img src="fotos/halloween.svg" alt="Dos estudiantes disfrazados junto a calabazas" width="1200" height="800" loading="lazy">
+                <figcaption>Fiesta de Halloween</figcaption>
+              </figure>
+              <figure class="galeria-foto">
+                <img src="fotos/cumpleanos.svg" alt="Dos estudiantes con globos y un pastel" width="1200" height="800" loading="lazy">
+                <figcaption>Cumpleaños</figcaption>
+              </figure>
+              <figure class="galeria-foto">
+                <img src="fotos/certificado.svg" alt="Un estudiante muestra su certificado" width="1200" height="800" loading="lazy">
+                <figcaption>Logros del TOEFL</figcaption>
+              </figure>
+            </div>
+            <div class="galeria-controles">
+              <button type="button" class="galeria-anterior" aria-label="Foto anterior"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+              <button type="button" class="galeria-siguiente" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+              <button type="button" class="galeria-pausa">Pausar</button>
+              <span class="galeria-cuenta">1 de 5</span>
+            </div>
+          </div>
+          <figure class="opinion">
+            <blockquote>“Excelente escuela, los maestros tienen pasión y sobre todo mucha paciencia”</blockquote>
+            <figcaption>Opinión pública en Facebook, septiembre de 2025.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS: <details> abre y cierra cada respuesta sin JavaScript -->
+    <section id="preguntas" class="seccion gris">
+      <div class="contenedor preguntas-columnas">
+        <h2>Preguntas frecuentes</h2>
+        <div class="preguntas">
+          <details open>
+            <summary>¿Dan certificado? ¿Tiene validez oficial?</summary>
+            <p><span class="pendiente">[La escuela debe confirmar qué documento entrega y qué validez tiene]</span></p>
+          </details>
+          <details>
+            <summary>¿Desde qué edad pueden entrar los niños?</summary>
+            <p><span class="pendiente">[Edad mínima]</span></p>
+          </details>
+          <details>
+            <summary>Nunca he estudiado inglés, ¿puedo entrar?</summary>
+            <p>Sí, hay clases para todos los niveles. <span class="pendiente">[Cómo se asigna el nivel]</span></p>
+          </details>
+          <details>
+            <summary>¿Cómo puedo pagar?</summary>
+            <p>Con depósito bancario o transferencia. <span class="pendiente">[Confirmar formas de pago]</span></p>
+          </details>
+          <details>
+            <summary>¿Cuándo empieza el próximo grupo?</summary>
+            <p><span class="pendiente">[Fecha de inicio]</span></p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO: cada opción abre su aplicación en el dispositivo
+         wa.me  abre WhatsApp
+         tel:   abre el teléfono
+         mailto: abre el correo, con asunto y mensaje ya escritos -->
+    <section id="contacto" class="seccion magenta">
+      <div class="contenedor contacto-columnas">
+        <div class="contacto-datos">
+          <h2>Ven a conocernos</h2>
+          <ul class="vias">
+            <li>
+              <a class="via" href="https://wa.me/525515474118?text=Hola%2C%20quiero%20informes%20sobre%20los%20cursos%20de%20ingl%C3%A9s">
+                <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 20l1.3-4.200A8.3 8.3 0 1 1 8.4 18.800z"/><path d="M9 8.500c0 3.5 3 6.5 6.5 6.500l1-1.8-2.2-1.2-1 1c-1.2-.5-2-1.3-2.5-2.500l1-1L10.7 7.500z"/></svg>
+                <span><strong>WhatsApp</strong> <span class="via-dato">55 1547 4118</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="via" href="tel:+525515474118">
+                <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M5 3.500h4l1.8 4.7-2.4 1.700c1 2.3 2.9 4.2 5.2 5.200l1.7-2.4 4.7 1.800v4c0 1-.9 1.7-1.9 1.600C10.5 19.5 4.5 13.5 3.9 5.9 3.8 4.6 4.2 3.5 5 3.500z"/></svg>
+                <span><strong>Llamar</strong> <span class="via-dato">55 1547 4118</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="via" href="mailto:info@encenter.com.mx?subject=Informes%20sobre%20cursos%20de%20ingl%C3%A9s&amp;body=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informes%20sobre%20los%20cursos.%0A%0AMi%20nombre%3A%20%0ACurso%20que%20me%20interesa%3A%20">
+                <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M3 5.500h18v13H3zM3 6.500l9 7 9-7"/></svg>
+                <span><strong>Enviar correo</strong> <span class="via-dato">info@encenter.com.mx</span></span>
+              </a>
+            </li>
+          </ul>
+          <p class="ayuda-correo">¿No se abrió tu correo? <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info@encenter.com.mx&amp;su=Informes%20sobre%20cursos%20de%20ingl%C3%A9s" target="_blank" rel="noopener">Escribe desde Gmail</a><span class="copiar-grupo" hidden> o <button type="button" class="copiar" data-copiar="info@encenter.com.mx">copia la dirección</button></span>.</p>
+        </div>
+        <div class="contacto-horario">
+          <h3>Horario de atención</h3>
+          <dl>
+            <div><dt>Lunes a viernes</dt><dd>7:00 a. m. a 7:30 p. m.</dd></div>
+            <div><dt>Sábado</dt><dd>7:30 a. m. a 5:30 p. m.</dd></div>
+            <div><dt>Domingo</dt><dd>7:30 a. m. a 1:00 p. m.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAPA: es el mapa de Google, necesita internet para verse -->
+    <section id="mapa" class="mapa" aria-label="Ubicación de la escuela">
+      <iframe
+        src="https://www.google.com/maps?q=Encenter+Tulyehualco&amp;z=17&amp;hl=es&amp;output=embed"
+        title="Mapa de Google con la ubicación de Encenter Tulyehualco"
+        loading="lazy" allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="mapa-ficha">
+        <h3>Encenter Tulyehualco</h3>
+        <address>
+          Belisario Domínguez 2, esq. I.&nbsp;Zaragoza<br>
+          Santiago Tulyehualco, Xochimilco<br>
+          C.P. 16750, Ciudad de México
+        </address>
+        <a class="boton" href="https://www.google.com/maps/dir/?api=1&amp;destination=Encenter+Tulyehualco" target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <div class="contenedor pie-columnas">
+      <a class="marca" href="#inicio" aria-label="Encenter Tulyehualco, volver al inicio">
+        <img src="logo.svg" alt="" width="52" height="52">
+        <span class="marca-texto"><strong>Encenter</strong><small>Tulyehualco</small></span>
+      </a>
+      <nav class="redes" aria-label="Redes sociales">
+        <a href="https://www.facebook.com/encentertulye/">Facebook</a>
+        <a href="https://www.instagram.com/encenter4/">Instagram</a>
+        <a href="https://www.youtube.com/@encentertulye8006">YouTube</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- BARRA DEL CELULAR: contacto a un toque, al alcance del pulgar -->
+  <div class="barra-contacto">
+    <a class="boton" href="https://wa.me/525515474118?text=Hola%2C%20quiero%20informes%20sobre%20los%20cursos%20de%20ingl%C3%A9s">WhatsApp</a>
+    <a class="boton boton-borde" href="tel:+525515474118">Llamar</a>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,549 @@
+/* ==========================================================
+   Encenter Tulyehualco: estilos de la página
+   Para cambiar un color en todo el sitio, edita la lista :root
+   ========================================================== */
+
+:root {
+  --amarillo: #F5EA2A;
+  --azul: #35C0F0;
+  --magenta: #F0409A;
+  --naranja: #F8961F;
+  --verde: #9CCB3B;
+  --gris: #EFEFEC;
+  --tinta: #141414;   /* textos, líneas y botones */
+  --blanco: #FFFFFF;
+  --espacio-seccion: clamp(56px, 7vw, 100px);
+  --espacio-interno: clamp(28px, 3.5vw, 44px);
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+  scroll-padding-top: 74px;   /* para que el encabezado fijo no tape los títulos */
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--blanco);
+  color: var(--tinta);
+  font-family: Lexend, "Trebuchet MS", sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+h1, h2, h3, p, dl, dd, ol, figure, blockquote { margin: 0; }
+img, svg { max-width: 100%; }
+a { color: inherit; }
+h1 {
+  font-size: clamp(40px, 5.6vw, 72px);
+  line-height: 1.02;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+h2 {
+  font-size: clamp(32px, 4.4vw, 52px);
+  line-height: 1.06;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h3 { font-size: 25px; line-height: 1.2; font-weight: 700; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+
+/* ---------- Piezas que se repiten ---------- */
+.contenedor {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-inline: clamp(18px, 4vw, 48px);
+}
+.seccion { padding-block: var(--espacio-seccion); }
+.seccion > .contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--espacio-interno);
+}
+
+.naranja { background: var(--naranja); }
+.azul { background: var(--azul); }
+.verde { background: var(--verde); }
+.magenta { background: var(--magenta); }
+.gris { background: var(--gris); }
+
+.botones { display: flex; flex-wrap: wrap; gap: 12px; }
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  min-height: 52px;
+  padding: 0 26px;
+  border: 2px solid var(--tinta);
+  background: var(--tinta);
+  color: var(--blanco);
+  font-weight: 600;
+  text-decoration: none;
+}
+.boton, .enlace, .menu-boton { touch-action: manipulation; }
+.boton:active, .enlace:active, .menu-boton:active { opacity: 0.75; }
+.boton-borde { background: transparent; color: var(--tinta); }
+
+.titulo-con-texto { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 20px 56px; }
+.titulo-con-texto h2 { flex: 1 1 420px; min-width: 0; }
+.titulo-con-texto p { flex: 1 1 340px; min-width: 0; font-size: 18px; }
+
+/* Texto que solo leen los lectores de pantalla */
+.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Dato que falta confirmar. Cuando esté el dato, quita el <span> del HTML. */
+.pendiente {
+  display: inline-block;
+  padding: 1px 8px;
+  border: 1.5px dashed var(--tinta);
+  background: var(--blanco);
+  font-size: 15px;
+}
+
+/* ---------- Encabezado ---------- */
+.saltar {
+  position: absolute;
+  left: 16px;
+  top: -80px;
+  z-index: 30;
+  padding: 12px 18px;
+  background: var(--tinta);
+  color: var(--blanco);
+}
+.saltar:focus { top: 12px; }
+
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding-top: env(safe-area-inset-top, 0px);
+  background: var(--blanco);
+  border-bottom: 2px solid var(--tinta);
+}
+.encabezado-fila { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-block: 12px; }
+.marca { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.marca-texto { display: flex; flex-direction: column; line-height: 1.05; }
+.marca-texto strong { font-size: 24px; font-weight: 600; letter-spacing: -0.02em; }
+.marca-texto small { font-size: 14px; }
+.menu { display: flex; gap: 0 26px; font-size: 16px; }
+.menu a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  border-block: 4px solid transparent;
+  font-weight: 500;
+  text-decoration: none;
+}
+.menu a[aria-current] { border-bottom-color: var(--magenta); }
+.menu-boton { display: none; }
+.redes { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+.redes a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ---------- Reseñas de Google ---------- */
+.resenas { padding-block: clamp(28px, 3.5vw, 44px); border-bottom: 2px solid var(--tinta); }
+.resenas-columnas { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 48px; }
+.calificacion { display: flex; align-items: center; gap: 16px; }
+.calificacion > strong { font-size: clamp(56px, 5vw, 76px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; }
+.calificacion p { font-size: 16px; }
+.estrellas { display: flex; gap: 2px; }
+.estrellas svg { width: 26px; height: 26px; fill: var(--tinta); stroke: var(--tinta); stroke-width: 1.2; }
+.resenas blockquote {
+  flex: 1 1 300px;
+  min-width: 0;
+  font-size: clamp(20px, 1.9vw, 26px);
+  line-height: 1.3;
+  font-weight: 600;
+  text-wrap: balance;
+}
+.resenas .boton { align-self: center; }
+
+/* ---------- Portada ---------- */
+.portada { background: var(--amarillo); }
+.portada-columnas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 40px;
+  padding-block: clamp(36px, 5vw, 56px);
+}
+.portada-texto {
+  flex: 1 1 400px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+.portada-texto > p { max-width: 36ch; font-size: clamp(18px, 1.7vw, 21px); }
+.portada-dibujo { flex: 1 1 340px; min-width: 0; display: flex; justify-content: center; }
+.rombos { display: block; width: 100%; max-width: 540px; height: auto; }
+
+/* ---------- Cursos ---------- */
+.cursos { display: flex; flex-wrap: wrap; gap: 14px; }
+.curso {
+  flex: 1 1 300px;
+  min-width: 0;
+  min-height: clamp(200px, 20vw, 250px);
+  padding: clamp(24px, 3vw, 36px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.curso-ancho { flex-basis: 420px; }
+.curso h3 { font-size: clamp(26px, 2.6vw, 34px); line-height: 1.1; }
+.curso p { max-width: 44ch; }
+.curso .curso-datos { margin-top: auto; }
+.enlace {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+
+/* ---------- TOEFL ---------- */
+.pasos { display: flex; flex-wrap: wrap; gap: 24px 32px; padding: 0; list-style: none; }
+.pasos li { flex: 1 1 200px; min-width: 0; padding-top: 14px; border-top: 3px solid var(--tinta); }
+.pasos h3 { font-size: 22px; }
+.pasos p { margin-top: 6px; font-size: 16px; }
+
+/* ---------- La escuela: galería y opinión ---------- */
+.escuela-columnas { display: grid; gap: clamp(28px, 4vw, 64px); align-items: center; }
+.galeria-fotos { display: grid; overflow: hidden; background: var(--gris); }
+.galeria-foto {   /* todas ocupan el mismo lugar, una sobre otra */
+  grid-area: 1 / 1;
+  position: relative;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1.2s ease, visibility 0s 1.2s;
+}
+.galeria-foto.visible { opacity: 1; visibility: visible; transition-delay: 0s; }
+.galeria-foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transform: scale(1.06);
+  transition: transform 6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.galeria-foto.visible img { transform: scale(1); }
+.galeria-foto figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 8px 16px;
+  background: var(--blanco);
+  font-weight: 600;
+  font-size: 16px;
+}
+.galeria-controles { display: none; }
+.js .galeria-controles { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
+.galeria-controles button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0;
+  border: 2px solid var(--tinta);
+  background: var(--blanco);
+  color: var(--tinta);
+  font: 600 16px/1 Lexend, sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.galeria-controles button:active { background: var(--gris); }
+.galeria-controles button:focus-visible, .menu-boton:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.galeria-controles .galeria-pausa { min-width: 112px; }
+.galeria-controles path { fill: none; stroke: currentColor; stroke-width: 3; }
+.galeria-cuenta { margin-left: auto; font-size: 16px; font-variant-numeric: tabular-nums; }
+
+/* Sin JavaScript se muestran todas las fotos, una junto a otra */
+html:not(.js) .galeria-fotos { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+html:not(.js) .galeria-foto { grid-area: auto; opacity: 1; visibility: visible; }
+
+.opinion { display: flex; flex-direction: column; gap: 14px; }
+.opinion blockquote {
+  max-width: 26em;
+  font-size: clamp(24px, 3vw, 38px);
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.opinion figcaption { font-size: 16px; }
+
+/* ---------- Horarios ---------- */
+.turnos { display: flex; flex-wrap: wrap; gap: 32px; }
+.turno {
+  flex: 1 1 200px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 6px solid var(--tinta);
+}
+
+/* ---------- Preguntas ---------- */
+.seccion > .preguntas-columnas { flex-flow: row wrap; gap: 32px 56px; }
+.preguntas-columnas h2 { flex: 1 1 280px; min-width: 0; }
+.preguntas { flex: 2 1 440px; min-width: 0; border-bottom: 2px solid var(--tinta); }
+.preguntas details { border-top: 2px solid var(--tinta); }
+.preguntas summary {
+  min-height: 64px;
+  padding: 18px 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  list-style: none;
+}
+.preguntas summary::-webkit-details-marker { display: none; }
+.preguntas summary::after {   /* flecha que indica si está abierta */
+  content: "";
+  flex: none;
+  width: 11px;
+  height: 11px;
+  margin-right: 6px;
+  border: solid var(--tinta);
+  border-width: 0 3px 3px 0;
+  transform: translateY(-3px) rotate(45deg);
+}
+.preguntas details[open] summary::after { transform: translateY(3px) rotate(225deg); }
+.preguntas details p { max-width: 62ch; padding-bottom: 24px; }
+
+/* ---------- Contacto ---------- */
+.seccion > .contacto-columnas { flex-flow: row wrap; align-items: flex-start; gap: 40px 64px; }
+.contacto-datos {
+  flex: 1 1 420px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.vias { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.via {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 76px;
+  padding: 12px 20px;
+  background: var(--blanco);
+  border: 2px solid var(--tinta);
+  text-decoration: none;
+  touch-action: manipulation;
+}
+.via:active { background: var(--gris); }
+.via svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.via > span { min-width: 0; line-height: 1.35; }
+.via strong { display: block; font-size: 19px; }
+.via-dato { overflow-wrap: anywhere; }
+.ayuda-correo { font-size: 16px; line-height: 1.8; }
+.ayuda-correo a { font-weight: 600; }
+.copiar {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.copiar:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.contacto-horario { flex: 1 1 340px; min-width: 0; }
+.contacto-horario dl { margin-top: 16px; border-bottom: 2px solid var(--tinta); }
+.contacto-horario dl div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 20px;
+  padding: 12px 0;
+  border-top: 2px solid var(--tinta);
+}
+.contacto-horario dt { font-weight: 600; }
+
+/* ---------- Mapa ---------- */
+.mapa { position: relative; background: var(--gris); }
+.mapa iframe { display: block; width: 100%; height: clamp(320px, 38vw, 560px); border: 0; }
+.mapa-ficha {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 26px clamp(18px, 4vw, 48px) 32px;
+  background: var(--blanco);
+}
+.mapa-ficha address { font-style: normal; }
+@media (min-width: 961px) {   /* en pantallas anchas la dirección va sobre el mapa */
+  .mapa-ficha {
+    position: absolute;
+    right: max(48px, calc((100vw - 1240px) / 2 + 48px));
+    top: 50%;
+    width: 410px;
+    padding: 28px;
+    border: 2px solid var(--tinta);
+    transform: translateY(-50%);
+  }
+}
+
+/* ---------- Pie de página ---------- */
+.pie { padding-block: 32px; background: var(--tinta); color: var(--blanco); }
+.pie-columnas { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+.pie a:focus-visible { outline-color: var(--blanco); }
+
+.barra-contacto { display: none; }
+
+/* ---------- Efectos con mouse (no se quedan pegados al tocar) ---------- */
+@media (hover: hover) and (pointer: fine) {
+  .menu a:hover { border-bottom-color: var(--tinta); }
+  .boton:hover { background: var(--blanco); color: var(--tinta); }
+  .boton-borde:hover { background: var(--tinta); color: var(--blanco); }
+  .via:hover { background: var(--tinta); color: var(--blanco); }
+  .enlace:hover { text-decoration-thickness: 4px; }
+}
+
+/* ---------- Tabletas y celulares: menú desplegable ---------- */
+@media (max-width: 960px) {
+  .menu-boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 14px;
+    border: 2px solid var(--tinta);
+    background: var(--blanco);
+    color: var(--tinta);
+    font: 600 16px/1 Lexend, sans-serif;
+    cursor: pointer;
+  }
+  .menu-boton path { fill: none; stroke: currentColor; stroke-width: 2.5; }
+  .menu-boton .icono-cerrar,
+  .menu-boton[aria-expanded="true"] .icono-abrir { display: none; }
+  .menu-boton[aria-expanded="true"] .icono-cerrar { display: inline; }
+  .menu {
+    flex: 1 0 100%;
+    flex-direction: column;
+    margin-top: 12px;
+    max-height: calc(100dvh - 160px);
+    overflow-y: auto;
+    font-size: 19px;
+  }
+  .menu a { flex: none; }
+  .menu a { min-height: 52px; border-block: 0; border-top: 1px solid #CFCFCA; }
+  .menu a[aria-current] { font-weight: 700; }
+  .js .menu:not(.abierto) { display: none; }   /* sin JavaScript, el menú queda visible */
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 640px) {
+  .pie { padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px)); }   /* espacio para la barra fija */
+  .curso { min-height: 0; }
+  .barra-contacto {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 15;
+    display: flex;
+    gap: 10px;
+    padding: 10px 18px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: var(--blanco);
+    border-top: 2px solid var(--tinta);
+  }
+  .barra-contacto .boton { flex: 1 1 0; }
+  .barra-contacto .boton:first-child { flex-grow: 1.6; }
+}
+
+/* ---------- Tableta y iPad (vertical): portada en dos columnas ---------- */
+@media (min-width: 700px) and (max-width: 960px) {
+  .portada-columnas { flex-wrap: nowrap; gap: 32px; }
+  .portada-texto, .portada-dibujo { flex: 1 1 0; }
+  .portada h1 { font-size: 44px; }
+  .curso { flex-basis: calc(50% - 7px); }
+}
+
+/* ---------- iPad horizontal, laptop y más: galería junto a la opinión ---------- */
+@media (min-width: 961px) {
+  .curso { flex-basis: calc(33.33% - 14px); }        /* tres arriba */
+  .curso-ancho { flex-basis: calc(50% - 7px); }     /* y dos abajo */
+  .escuela-columnas { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .opinion blockquote { font-size: clamp(26px, 2.6vw, 38px); }
+}
+
+/* ---------- Monitores grandes y televisiones: todo crece en proporción ---------- */
+@media (min-width: 1700px) {
+  body { font-size: 20px; }
+  .contenedor { max-width: min(82vw, 2000px); }
+  h1 { font-size: clamp(72px, 5vw, 128px); }
+  h2 { font-size: clamp(52px, 3.4vw, 84px); }
+  h3, .turno h3, .pasos h3 { font-size: 30px; }
+  .rombos { max-width: min(36vw, 860px); }
+  .portada-texto > p { font-size: 26px; }
+  .titulo-con-texto p { font-size: 23px; }
+  .via strong { font-size: 23px; }
+  .mapa-ficha { width: 440px; right: max(48px, 9vw); }
+  .boton { min-height: 62px; padding-inline: 34px; font-size: 20px; }
+  .menu, .calificacion p, .ayuda-correo, .pasos p, .redes { font-size: 19px; }
+  .pendiente { font-size: 17px; }
+  .preguntas summary { font-size: 24px; }
+}
+
+/* ---------- Celulares muy angostos ---------- */
+@media (max-width: 360px) {
+  .boton { padding-inline: 16px; font-size: 16px; }
+}
+
+/* ---------- Celular acostado: el encabezado no se queda fijo, para ganar espacio ---------- */
+@media (max-height: 480px) and (orientation: landscape) {
+  .encabezado { position: relative; }
+  html { scroll-padding-top: 12px; }
+  .portada-columnas { flex-wrap: nowrap; }
+  .portada-texto, .portada-dibujo { flex: 1 1 0; }
+  .portada h1 { font-size: 34px; }
+  .portada-columnas { padding-block: 18px; }
+  .portada-texto { gap: 14px; }
+  .rombos { max-width: 250px; }
+}
+
+/* ==========================================================
+   MOVIMIENTO AL DESPLAZARSE (lo activa efectos.js)
+   ========================================================== */
+.progreso {   /* línea que avanza conforme bajas */
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -5px;
+  height: 5px;
+  background: var(--magenta);
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+.aparece {   /* las piezas entran subiendo un poco */
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s cubic-bezier(0.23, 1, 0.32, 1), transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+.aparece.ya { opacity: 1; transform: none; }
+
+/* Respeta a quien pidió menos movimiento en su dispositivo */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .aparece { transform: none; }
+  .galeria-foto { transition-duration: 0.3s, 0s; }
+  .galeria-foto img { transform: none; transition: none; }
+}
